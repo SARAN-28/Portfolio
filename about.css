@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.5;
+    color: rgb(51, 51, 51);
+}
+.navigation-bar{
+    top: 0;
+    left: 0;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(233, 232, 230);
+    padding:20px 35px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+.navigation-bar h1{
+    color: rgb(34, 34, 34);
+    font-weight: 700;
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+.navigation-bar ul{
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+.navigation-bar ul li a{
+    position: relative;
+    text-decoration: none;
+    color: #222222;
+    font-weight: 600;
+    font-size: 20px;
+    transition: color 2s ease-in-out;
+}
+.navigation-bar ul li a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background-color: rgb(52, 183, 167);
+    transition: color 0.5s ease-out;
+}
+.navigation-bar ul li a:hover{
+    color: rgb(52, 183, 167);
+}
+.navigation-bar ul li a:hover::after{
+    width: 100%;
+}
+/* .about {
+  padding: 60px 0;
+}
+.about .section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.about .section-title h2 {
+  font-weight: 700;
+  font-size: 32px;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.about .section-title p {
+  margin-bottom: 0;
+  color: #6c757d;
+}
+
+.about .content h3 {
+  font-weight: 700;
+  font-size: 26px;
+  color: #37517e;
+}
+
+.about .content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about .content ul li {
+  padding-bottom: 10px;
+}
+
+.about .content ul i {
+  color: #47b2e4;
+  font-size: 18px;
+  padding-right: 5px;
+}
+
+.about .content p {
+  margin-top: 20px;
+} */
